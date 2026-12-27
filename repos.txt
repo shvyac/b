@@ -1929,3 +1929,11 @@ kepano/defuddle
 SingggggYee/awesome-llm-knowledge-bases
 shvyac/awesome-ai-powered-executive-dashboards
 shvyac/awesome-obsidian-ai-engineering
+build123d/build123d
+looooo/freecad.gears
+GarryBGoode/py_gearworks
+meadiode/cq_gears
+aewallin/opencamlib
+GridSpace/grid-apps
+LinuxCNC/linuxcnc
+winder/Universal-G-Code-Sender
