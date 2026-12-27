@@ -2,7 +2,7 @@
 // Usage: GITHUB_TOKEN=... node src/gen.mjs [repos.txt] [outDir]
 import { readFileSync, mkdirSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
-import { renderRepo, renderNew } from "./badge.mjs";
+import { renderRepo, renderLite, renderNew } from "./badge.mjs";
 
 export const REPO_RE = /^[A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+$/;
 
@@ -65,6 +65,12 @@ export async function generate(repos, token, outDir, { fetchFn = fetch, batch = 
       const file = join(outDir, `${r}.svg`);
       mkdirSync(dirname(file), { recursive: true });
       writeFileSync(file, renderRepo(infos[j], { owner: r.split("/")[0], now }));
+      if (r.split("/")[0].toLowerCase() === "shvyac") {
+        // "_" cannot be a GitHub username, so _/<repo>.svg never collides with a real owner.
+        const lite = join(outDir, "_", `${r.split("/")[1]}.svg`);
+        mkdirSync(dirname(lite), { recursive: true });
+        writeFileSync(lite, renderLite(infos[j]));
+      }
       infos[j] ? ok++ : missing++;
     });
   }

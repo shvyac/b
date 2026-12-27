@@ -89,6 +89,15 @@ export function renderRepo(info, { owner, now = new Date() } = {}) {
   return renderSegments(segs);
 }
 
+// Lite variant for the "shvyac's awesome lists" section: stars + forks only.
+export function renderLite(info) {
+  if (!info) return renderSegments([{ text: "n/a", bg: MUTED }]);
+  return renderSegments([
+    { text: fmtStars(info.stars), bg: GRAY, star: true },
+    { text: `fork ${info.forks}`, bg: "#6a6a6a" },
+  ]);
+}
+
 export function renderNew() {
   return renderSegments([{ text: "NEW", bg: RED }]);
 }

@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { mkdtempSync, readFileSync, existsSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { fmtStars, fmtDate, fmtAge, esc, renderRepo } from "../src/badge.mjs";
+import { fmtStars, fmtDate, fmtAge, esc, renderRepo, renderLite } from "../src/badge.mjs";
 import { parseRepos, buildQuery, generate } from "../src/gen.mjs";
 
 test("fmtStars", () => {
@@ -73,6 +73,15 @@ test("generate with mocked GitHub (missing repo -> n/a, batches)", async () => {
   assert.match(readFileSync(join(dir, "gone/x.svg"), "utf8"), /n\/a/);
   assert.ok(existsSync(join(dir, "Foo/Bar.svg")));
   assert.ok(existsSync(join(dir, "new.svg")));
+  const lite = readFileSync(join(dir, "_/a.svg"), "utf8");
+  assert.match(lite, /fork 1/);
+  assert.doesNotMatch(lite, /release|commit/);
+  assert.ok(!existsSync(join(dir, "_/Bar.svg")));
+});
+
+test("renderLite", () => {
+  assert.match(renderLite({ stars: 5, forks: 2 }), /fork 2/);
+  assert.match(renderLite(null), /n\/a/);
 });
 
 test("fatal API error aborts", async () => {
