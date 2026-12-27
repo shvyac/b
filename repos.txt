@@ -1779,3 +1779,4 @@ traceopt-ai/traceml
 utkuozdemir/nvidia_gpu_exporter
 wjwei-handsome/Slurmer
 xpluspro/Awaitless
+shvyac/awesome-reverse-engineering-ai
