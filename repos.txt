@@ -67,10 +67,12 @@ amazon-braket/amazon-braket-sdk-python
 aminfara/matrix
 Anai-Guo/LabAgent
 anastruct/anaStruct
+AndPuQing/gflow
 andremichelle/openDAW
 AndrewCTF/velocity
 andybrewer/mvp
 AndyEverything/openproject-mcp-server
+andylizf/open-daytona
 andylow92/file-system-brain-mcp
 Andyyyy64/whichllm
 angular/components
@@ -131,6 +133,8 @@ autonomousdrivingkr/Awesome-Autonomous-Driving
 awesome-selfhosted/awesome-selfhosted
 awesome-skills/5-whys-skill
 awkoy/notion-mcp-server
+aws-samples/aws-hpc-recipes
+awslabs/awsome-distributed-ai
 awslabs/iam-policy-autopilot
 awslabs/mcp
 awslabs/palace
@@ -151,6 +155,7 @@ Azure/azure-sdk-for-python
 Azure/Azure-Verified-Modules
 Azure/azureml-examples
 Azure/bicep
+Azure/cyclecloud-slurm
 Azure/Microsoft-Defender-for-Cloud
 babs/mcp-auth-proxy
 BadgerBallroom/away
@@ -173,6 +178,7 @@ Bevel-Software/Hexis
 bilawalsidhu/gods-eye-view
 BillionsBobby/JevRouter
 BillyDM/awesome-audio-dsp
+bioteam/claude-science-hpc-integrations
 birobirobiro/awesome-shadcn-ui
 bitbonsai/mcpvault
 blacktop/ida-mcp-rs
@@ -227,6 +233,7 @@ casdoor/casdoor
 cavoiie/fluent-cfd-skill
 cb-geo/mpm
 ccxt/ccxt
+ceems-dev/ceems
 ceph/ceph
 CFDEMproject/CFDEMcoupling-PUBLIC
 CFDEMproject/LIGGGHTS-PUBLIC
@@ -237,6 +244,7 @@ Chalarangelo/30-seconds-of-code
 chaos-polymtl/lethe
 chaos/pdsh
 chapel-lang/chapel
+Charlie-Z-work/slurm-mcp-server
 charmbracelet/crush
 chartbrew/chartbrew
 chartist-js/chartist
@@ -271,12 +279,14 @@ cobbler/cobbler
 coddingtonbear/obsidian-local-rest-api
 codeofaxel/Kiln
 codepawl/crucible
+coderonion/awesome-cuda-and-hpc
 CodeToCAD/CodeToCAD
 coldfront/coldfront
 compiler-explorer/compiler-explorer
 ComplianceCow/cow-mcp
 ComputationalRadiationPhysics/picongpu
 conda-forge/miniforge
+containers/kubernetes-mcp-server
 containers/ramalama
 contentful/contentful-mcp-server
 continuedev/continue
@@ -371,7 +381,9 @@ dr-bill-c/MYSTRAN
 drawdb-io/drawdb
 DrTimothyAldenDavis/SuiteSparse
 drupal/drupal
+dstackai/dstack
 dstdev/awesome-hpc
+dsx-ai-factory/topograph
 DualSPHysics/DualSPHysics
 duckdb/duckdb-wasm
 duncan-m/auto-story-map
@@ -427,6 +439,8 @@ excalidraw/excalidraw
 exo-explore/exo
 f00b4r0/acarsdec
 f4exb/sdrangel
+facebookincubator/submitit
+facebookresearch/gcm
 falkTX/Carla
 Farenhytee/database-sentinel
 faucetdb/faucet
@@ -447,6 +461,7 @@ flesler/mcp-tasks
 florath/rmtoo
 floriscornel/teams-mcp
 flux-framework/flux-core
+Flux159/mcp-server-kubernetes
 foldynl/QLog
 fontello/fontello
 fontsource/fontsource
@@ -474,8 +489,10 @@ FunplayAI/funplay-unity-mcp
 Fyrd/caniuse
 gabera/mcp_redmine
 GadatheGod/artcraft-mcp-unified-router
+galaxyproject/ansible-slurm
 gaoxifeng/Robust-Hexahedral-Re-Meshing
 gaphor/gaphor
+gbrlpzz/eth-euler-hpc-mcp
 gchq/CyberChef
 ge0rg/aprsdroid
 GemZombie/GZJam
@@ -491,6 +508,7 @@ gilbarbara/logos
 gildas-lormeau/SingleFile
 ginkgo-project/ginkgo
 GiordanoAgateRSE/SPHERA
+giovtorres/slurm-docker-cluster
 gismo/gismo
 gitbutlerapp/gitbutler
 github/github-mcp-server
@@ -565,9 +583,11 @@ HelpCode-ai/anythingmcp
 herdodp/snapgent-connector
 herdrdev/herdr
 heroui-inc/heroui
+HeshamFS/materials-simulation-skills
 HexRaysSA/ida-mcp
 hexsecs/awesome-automotive-security
 HighFiveDetroit/awesome-industrial
+hill/lazyslurm
 hiyouga/LlamaFactory
 HKUDS/Vibe-Trading
 hlorus/CAD_Sketcher
@@ -683,8 +703,10 @@ juniorssalvador/redmine_local_ai
 jupyterlite/jupyterlite
 jw2122-kiwi/artcraft-mcp
 jztan/redmine-mcp-server
+k8sgpt-ai/k8sgpt
 kabucom/kabusapi
 Kaelio/ktx
+kagent-dev/kagent
 kaipartmann/Peridynamics.jl
 kajisho5/ffmpeg-skill
 kanaworksai-hue/audio-studio-mcp
@@ -692,6 +714,7 @@ kanboard/kanboard
 kand-ta/kand
 kar-thik/openproject-mcp
 karakurai/visual_inspection
+karimknaebel/turm
 kbsali/php-redmine-api
 kbymhrs/redmine_plugin_check
 KenosInc/dwf-mcp-server
@@ -712,6 +735,7 @@ Kitware/ParaView
 Kitware/VTK
 kj648/requirement-clarifier
 kjranyone/artcraft-agent-skills
+kjrstory/awesome-cloud-hpc
 klassenserver7b/danceinterpreter-rs
 kleinhansda/artcraft-mcp-ha
 kmanditereza/manufacturing-ontology-neo4j
@@ -732,6 +756,7 @@ kvcache-ai/ktransformers
 Kyin-code/KDock
 kyleterry/awesome-radio
 la5nta/pat
+lablup/all-smi
 ladisk/pyEMA
 ladisk/pyFRF
 ladisk/pyuff
@@ -740,6 +765,7 @@ lammps/lammps
 langfuse/langfuse
 lanl/gridder
 laramies/theHarvester
+last9/gpu-telemetry
 latentcat/latentbox
 LaurieWired/GhidraMCP
 lballabio/QuantLib
@@ -787,6 +813,7 @@ lucide-icons/lucide
 lululxvi/deepxde
 Lumiwealth/lumibot
 Ly0n/awesome-robotic-tooling
+Lyken17/slurm-doc-markdown
 LYXLCF/-LabVIEW-CSM-MCP-Server
 lznnnnn1998/dsh-artcraft
 M-3LAB/awesome-industrial-anomaly-detection
@@ -838,6 +865,7 @@ matplotlib/mplfinance
 mattboldt/typed.js
 maxhayim/ShackScreen
 maxtepkeev/python-redmine
+mbhall88/ssubmit
 mbloch/mapshaper
 mborgerding/kissfft
 mbridak/not1mm
@@ -957,10 +985,13 @@ NationalSecurityAgency/ghidra
 nautechsystems/nautilus_trader
 nazeeh111/SolveTide
 nealwidener/monozukuri
+nebius/soperator
+neilmunday/slurm-mail
 Nek5000/Nek5000
 Nek5000/nekRS
 neka-nat/freecad-mcp
 nelladath/Intune-mcp-server
+NERSC/jupyterlab-slurm
 NERSC/shifter
 netdata/netdata
 neuralgcm/neuralgcm
@@ -998,11 +1029,13 @@ NVIDIA/dcgm-exporter
 NVIDIA/DeepStream
 NVIDIA/earth2studio
 NVIDIA/enroot
+NVIDIA/gpu-operator
 NVIDIA/hpc-container-maker
 NVIDIA/metropolis-nim-workflows
 NVIDIA/nccl
 NVIDIA/physicsnemo
 NVIDIA/pyxis
+NVIDIA/srt-slurm
 NVIDIA/TensorRT-LLM
 nwchemgit/nwchem
 observablehq/framework
@@ -1013,6 +1046,7 @@ octokatherine/readme.so
 okieselbach/AutopilotMonitor
 olcf/olcf-test-harness
 Oldcircle/geo-sleuth
+OleHolmNielsen/Slurm_tools
 ollama/ollama
 onozaty/redmine-mcp-server
 onthegomap/planetiler
@@ -1078,6 +1112,7 @@ osmlab/awesome-openstreetmap
 osrmt/osrmt
 OWNER/REPO
 P4nda0s/IDA-NO-MCP
+pab1it0/prometheus-mcp-server
 Paca-AI/paca
 palantir/blueprint
 papersgpt/papersgpt-for-zotero
@@ -1145,6 +1180,7 @@ pydoe/pydoe
 PyFR/PyFR
 pypr/pysph
 pyscf/pyscf
+PySlurm/pyslurm
 PySpice-org/PySpice
 pytorch/executorch
 pyvista/pyvista
@@ -1188,6 +1224,7 @@ QwenLM/qwen-code
 QwenLM/Qwen3-VL
 qybaihe/bla
 ra3xdh/qucs_s
+rackslab/Slurm-web
 radareorg/radare2
 radiantearth/stac-spec
 radix-ui/icons
@@ -1223,6 +1260,7 @@ Restream/redmine_elasticsearch
 ricosjp/truck
 ridafkih/keeper.sh
 rigetti/pyquil
+RIKEN-RCCS/HPC-Agentic-SDK
 rilldata/rill
 rioffe/speccheck
 ritz078/transform
@@ -1265,8 +1303,10 @@ scenario-labs/blender-plugin
 scenario-labs/skills
 SchedMD/slurm
 SciBlend/SciBlend
+SciMate-AI/HPC-Skills
 SciSharp/Awesome-DotNET-MCP
 sciyoshi/redmine-slack
+SckyzO/slurm_exporter
 sdatkinson/NeuralAmpModelerPlugin
 sdobber/BallroomSkatingSystem.jl
 sdypy/sdypy-EMA
@@ -1301,6 +1341,7 @@ shvyac/awesome-azure-ai-dynamics365-security
 shvyac/awesome-ballroom-dance
 shvyac/awesome-cad-cae
 shvyac/awesome-cms-ai
+shvyac/awesome-compute-cluster-ai
 shvyac/awesome-dashboards-visualization
 shvyac/awesome-ghost-artists
 shvyac/awesome-hamradio
@@ -1333,6 +1374,7 @@ skeletonlabs/skeleton
 skfolio/skfolio
 skyhook-io/radar
 skypilot-org/skypilot
+SlinkyProject/slurm-bridge
 SlinkyProject/slurm-operator
 sm0svx/svxlink
 smicallef/spiderfoot
@@ -1362,7 +1404,9 @@ stablyai/orca
 stack-chan/m5stack-avatar
 stack-chan/stackchan-arduino
 stack-of-tasks/pinocchio
+stackhpc/ansible-slurm-appliance
 stargatedaw/stargate
+stas00/ml-engineering
 statamic/cms
 stefan-jansen/machine-learning-for-trading
 stefan-jansen/zipline-reloaded
@@ -1417,6 +1461,7 @@ SwanLab/Swan
 sweetalert2/sweetalert2
 sweetrb/apple-notes-mcp
 sylabs/singularity
+Syllo/nvtop
 Systems-Modeling/SysML-v2-API-Services
 Systems-Modeling/SysML-v2-Pilot-Implementation
 Systems-Modeling/SysML-v2-Release
@@ -1451,8 +1496,10 @@ tequilahub/tequila
 terkelg/awesome-creative-coding
 terremoth/awesome-m5stack-cardputer
 TestLinkOpenSourceTRMS/testlink-code
+The66user/dft-autopilot-mcp
 theatre-js/theatre
 theCosmicCrafter/artcraft-mcp
+thediymaker/slurm-node-dashboard
 themesberg/flowbite
 themesberg/flowbite-svelte
 thenaturalist/awesome-business-intelligence
@@ -1482,6 +1529,7 @@ Tom-roujiang/Awesome-LLM-Quantitative-Trading-Papers
 Tomsabay/abaqus_agent
 tpaviot/pythonocc-core
 tpaviot/smesh
+traceopt-ai/traceml
 tractorjuice/arc-kit
 TradeMaster-NTU/TradeMaster
 tradingview/awesome-tradingview
@@ -1501,6 +1549,7 @@ TryGhost/Ghost
 tsparticles/tsparticles
 ttt30ga/awesome-product-design
 tugcantopaloglu/godot-mcp
+TUM-DAML/seml
 tumaer/JAXFLUIDS
 turboderp-org/exllamav2
 turboderp-org/exllamav3
@@ -1536,10 +1585,12 @@ upstash/context7
 uptrace/uptrace
 useblocks/sphinx-needs
 usekaneo/kaneo
+utkuozdemir/nvidia_gpu_exporter
 valhalla/valhalla
 valispace/ValispaceExcelPlugin
 valispace/ValispacePythonAPI
 varletjs/varlet
+VectorInstitute/vector-inference
 vega/vega-lite
 veorq/awesome-post-quantum
 verdulife/pi-artcraft
@@ -1582,6 +1633,7 @@ webiny/webiny-js
 webprofusion/OpenAudio
 WeilinDeng/ABAQUS
 WelSimLLC/WelSim-Apps
+WenzhuoXu/slurm-mcp
 WerWolv/ImHex
 Whfkl/Abaqus-Control-MCP
 whizystems/redmine-cli
@@ -1589,6 +1641,7 @@ wilsonfreitas/awesome-quant
 winterlzd/openSolid
 wix/react-native-ui-lib
 wix/wix-mcp
+wjwei-handsome/Slurmer
 WordPress/ai
 WordPress/mcp-adapter
 WordPress/openverse
@@ -1616,7 +1669,9 @@ xlite-dev/Awesome-LLM-Inference
 xorbitsai/inference
 XORwell/jama-cli
 xouel/artcraft-ai-bridge
+xpluspro/Awaitless
 xpzouying/xiaohongshu-mcp
+XuehaiPan/nvitop
 Xyce/Xyce
 xzhang66/MPM3D-F90
 yalmip/YALMIP
