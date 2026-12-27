@@ -1847,3 +1847,8 @@ HRuiCcc/RuiC-PoseAtlas
 hongye007/open-pose-costume
 Deeyu/ai-costume-gallery-zh
 shvyac/awesome-ai-image-video-music
+man-group/ArcticDB
+Point72/csp
+jpmorganchase/python-training
+man-group/dtale
+XTXMarkets/ternfs
