@@ -1962,3 +1962,8 @@ shubham-goel/4D-Humans
 yohanshin/WHAM
 zju3dv/EasyMocap
 zju3dv/GVHMR
+m5stack/M5Dial
+m5stack/M5StamPLC
+tobozo/M5Stack-SD-Updater
+GOB52/gob_unifiedButton
+GOB52/M5Stack_FlipBookSD
