@@ -1,1 +1,21 @@
-PLACEHOLDER
+# owner/repo per line for shvyac/awesome-AI-Powered-Executive-Dashboards. Case must match README URLs.
+apache/ossie
+apache/superset
+boringdata/boring-semantic-layer
+Canner/WrenAI
+ClickHouse/agentic-data-stack
+cube-js/cube
+dbt-labs/metricflow
+evidence-dev/evidence
+getredash/redash
+grafana/grafana
+grafana/mcp-grafana
+Kaelio/ktx
+lightdash/lightdash
+malloydata/malloy
+malloydata/publisher
+mckinsey/vizro
+metabase/metabase
+rilldata/rill
+shvyac/awesome-ai-powered-executive-dashboards
+shvyac/awesome-AI-Powered-Executive-Dashboards
