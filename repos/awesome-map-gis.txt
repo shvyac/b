@@ -1,0 +1,24 @@
+# owner/repo per line for shvyac/awesome-map-gis. Case must match README URLs.
+apache/sedona
+ClemensFischer/XAML-Map-Control
+developmentseed/lonboard
+Esri/awesome-arcgis-developers
+felt/tippecanoe
+hyperknot/openfreemap
+maplibre/martin
+mapterhorn/mapterhorn
+MapWindow/MapWindow5
+mbloch/mapshaper
+onthegomap/planetiler
+opengeos/geoai
+opengeos/GeoLibre
+opengeos/geolibre-rust
+opengeos/leafmap
+opengeos/RustGIS
+OSGeo/gdal
+OSGeo/grass
+osmlab/awesome-openstreetmap
+qgis/QGIS
+radiantearth/stac-spec
+shvyac/awesome-map-gis
+valhalla/valhalla
