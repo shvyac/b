@@ -1,0 +1,12 @@
+# owner/repo per line for shvyac/awesome-ai-dev-tools. Case must match README URLs.
+anomalyco/opencode
+anthropics/claude-code
+charmbracelet/crush
+cline/cline
+gitbutlerapp/gitbutler
+google-antigravity/antigravity-cli
+google-gemini/gemini-cli
+openai/codex
+QwenLM/qwen-code
+shvyac/awesome-ai-dev-tools
+warpdotdev/warp
