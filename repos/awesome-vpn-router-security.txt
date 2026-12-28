@@ -53,7 +53,7 @@ opnsense/core
 opnsense/plugins
 orf/gping
 owasp-amass/amass
-passeteque/gluetun
+passteque/gluetun
 pi-hole/pi-hole
 rathole-org/rathole
 s0md3v/Smap
