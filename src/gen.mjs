@@ -1,6 +1,6 @@
-// Generate badge SVGs for every owner/repo listed in repos.txt.
+// Generate badge SVGs for every owner/repo listed in repos.txt and repos/*.txt.
 // Usage: GITHUB_TOKEN=... node src/gen.mjs [repos.txt] [outDir]
-import { readFileSync, mkdirSync, writeFileSync } from "node:fs";
+import { readFileSync, mkdirSync, writeFileSync, existsSync, readdirSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { renderRepo, renderLite, renderNew } from "./badge.mjs";
 
@@ -84,7 +84,11 @@ if (process.argv[1] && process.argv[1].endsWith("gen.mjs")) {
   const [file = "repos.txt", outDir = "dist"] = process.argv.slice(2);
   const token = process.env.GITHUB_TOKEN;
   if (!token) throw new Error("GITHUB_TOKEN is required");
-  const repos = parseRepos(readFileSync(file, "utf8"));
+  // repos.txt (if present) plus every repos/*.txt next to it; parseRepos dedupes via Set.
+  const dir = join(dirname(file), "repos");
+  const files = [file, ...(existsSync(dir) ? readdirSync(dir).filter((f) => f.endsWith(".txt")).sort().map((f) => join(dir, f)) : [])];
+  const text = files.filter((f) => existsSync(f)).map((f) => readFileSync(f, "utf8")).join("\n");
+  const repos = parseRepos(text);
   const r = await generate(repos, token, outDir);
   console.log(`generated ${r.ok} badges, ${r.missing} missing (n/a)`);
 }
