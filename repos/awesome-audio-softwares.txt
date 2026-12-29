@@ -8,6 +8,7 @@ audacity/audacity
 BespokeSynth/BespokeSynth
 BillyDM/awesome-audio-dsp
 Boof2015/prism
+DamRsn/NeuralNote
 DISTRHO/Cardinal
 falkTX/Carla
 Frieve-A/audioreview
@@ -21,6 +22,7 @@ hydrogen-music/hydrogen
 librosa/librosa
 LMMS/lmms
 magenta/the-infinite-crate
+maskarauder/MicDrop
 miskibin/synkopa
 mixxxdj/mixxx
 nodiscc/awesome-linuxaudio
@@ -35,6 +37,7 @@ spotify/pedalboard
 stargatedaw/stargate
 storytold/soundcraft
 surge-synthesizer/OB-Xf
+surge-synthesizer/shortcircuit-xt
 surge-synthesizer/surge
 tildearrow/furnace
 visbot/vis_avs
