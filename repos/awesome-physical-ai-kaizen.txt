@@ -13,6 +13,7 @@ digitaltwinconsortium/ManufacturingOntologies
 dusty-nv/jetson-inference
 eclipse-basyx/basyx-java-server-sdk
 eclipse-basyx/basyx-python-sdk
+Edgenesis/shifu
 emqx/neuron
 FreeOpcUa/opcua-asyncio
 HighFiveDetroit/awesome-industrial
@@ -41,6 +42,7 @@ open-edge-platform/anomalib
 open-edge-platform/edge-ai-suites
 open-mmlab/mmaction2
 open-mmlab/mmpose
+open62541/open62541
 OpenGVLab/InternVideo
 protegeproject/protege
 QwenLM/Qwen3-VL
