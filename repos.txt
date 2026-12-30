@@ -1,2 +1,5 @@
 # Entries moved to repos/<awesome-list>.txt (one file per shvyac awesome list).
 # src/gen.mjs reads this file plus every repos/*.txt. Add new owner/repo lines to repos/<target-repo>.txt.
+Kymopsis/rf-math
+Geebs369/realaether
+simplemorse/koch-morse-data
