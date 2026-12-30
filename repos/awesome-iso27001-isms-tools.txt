@@ -37,3 +37,5 @@ umarmusman/ISO27001_Compliance_Document_Templates
 UnicisTech/unicis-platform-ce
 unidoc/isms
 verifywise-ai/verifywise
+camachosystems/msp-security-qbr-template
+camachosystems/compliance-evidence-tracker

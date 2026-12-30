@@ -324,3 +324,4 @@ YuzeHao2023/Awesome-MCP-Servers
 yzfly/Awesome-MCP-ZH
 zhizhuodemao/js-reverse-mcp
 Zuehlke/labview-mcp
+vostride/vostride

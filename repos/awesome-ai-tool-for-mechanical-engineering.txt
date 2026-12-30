@@ -17,3 +17,4 @@ pzfreo/build123d-mcp
 shvyac/awesome-ai-tool-for-mechanical-engineering
 vespo92/SolidworksMCP-TS
 wzyn20051216/solidworks-automation-skill
+fendouai/awesome-embodied-ai

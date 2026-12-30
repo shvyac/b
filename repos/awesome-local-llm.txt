@@ -63,3 +63,6 @@ xlite-dev/Awesome-LLM-Inference
 xorbitsai/inference
 Zackriya-Solutions/meetily
 zylon-ai/private-gpt
+tudor-22/Ergo
+Titanium-Devops/jde
+Orkas-AI/Orkas

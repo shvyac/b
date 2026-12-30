@@ -57,3 +57,4 @@ thenaturalist/awesome-business-intelligence
 TwiN/gatus
 uptrace/uptrace
 vega/vega-lite
+NikKurkov/sitewatcher

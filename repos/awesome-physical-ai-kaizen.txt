@@ -64,3 +64,4 @@ Yanhui-Lee/IAD-R1
 Yuhan-Shen/ProTAS
 z1oong/Building-Egocentric-Procedural-AI-Assistant
 ZijianWang-ZW/PPE_detection
+fendouai/awesome-embodied-ai

@@ -22,3 +22,4 @@ qgis/QGIS
 radiantearth/stac-spec
 shvyac/awesome-map-gis
 valhalla/valhalla
+carrabre/japan-tea-regions-geo-data
