@@ -5,6 +5,7 @@ alanbjohnston/CubeSatSim
 AlexandreRouma/SDRPlusPlus
 cjcliffe/CubicSDR
 csete/gpredict
+dividebysandwich/sdroxide
 DJ2LS/FreeDATA
 EA1FUO/AntennaSim
 f00b4r0/acarsdec
@@ -13,6 +14,7 @@ FFTW/fftw3
 foldynl/QLog
 freedv/freedv-gui
 ge0rg/aprsdroid
+Geebs369/realaether
 gnuradio/gnuradio
 gqrx-sdr/gqrx
 ham2k/app-polo
@@ -23,8 +25,10 @@ jgaeddert/liquid-dsp
 jontio/JAERO
 jr8ppg/zLog
 JS8Call-improved/JS8Call-improved
+jtdx-project/jtdx
 kgoba/ft8_lib
 kyleterry/awesome-radio
+Kymopsis/rf-math
 la5nta/pat
 luarvique/openwebrx
 magicbug/Cloudlog
@@ -35,9 +39,11 @@ NanoVNA-Saver/nanovna-saver
 OpenRTX/OpenRTX
 pothosware/SoapySDR
 qvarforth/trackdirect
+RadioFoundry/RadioFoundry
 rt-bishop/Look4Sat
 SatDump/SatDump
 shvyac/awesome-hamradio
+simplemorse/koch-morse-data
 sindresorhus/awesome
 sm0svx/svxlink
 thestk/rtaudio
