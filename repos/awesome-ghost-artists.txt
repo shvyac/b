@@ -1,11 +1,14 @@
 # owner/repo per line for shvyac/awesome-ghost-artists. Case must match README URLs.
 0xShug0/audio.cpp
+ACE-Music/ACE-Music-V1-Flash
+ACE-Music/ACE-Step-1.5
 ace-step/ACE-Step-1.5
 adefossez/demucs
 Anjok07/ultimatevocalremovergui
 ASLP-lab/DiffRhythm
 facebookresearch/audiocraft
 HeartMuLa/heartlib
+magenta/magenta-realtime
 MiniMax-AI/MiniMax-Music3
 multimodal-art-projection/YuE
 openutau/OpenUtau
