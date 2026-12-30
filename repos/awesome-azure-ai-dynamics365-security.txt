@@ -20,10 +20,5 @@ microsoft/azure-devops-mcp
 microsoft/azure-skills
 microsoft/Dataverse-skills
 microsoft/PowerPlatformConnectors
-MicrosoftDocs/azure-ai-docs
-MicrosoftDocs/dynamics-365-customer-engagement
 MicrosoftDocs/entra-docs
-MicrosoftDocs/power-automate-docs
-MicrosoftDocs/power-platform
-MicrosoftDocs/powerapps-docs
 shvyac/awesome-azure-ai-dynamics365-security
