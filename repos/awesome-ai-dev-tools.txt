@@ -10,3 +10,6 @@ openai/codex
 QwenLM/qwen-code
 shvyac/awesome-ai-dev-tools
 warpdotdev/warp
+swswordholy-tech/AgentsChat
+Orkas-AI/Orkas
+vostride/vostride
