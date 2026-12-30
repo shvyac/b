@@ -70,3 +70,6 @@ virattt/ai-hedge-fund
 wangzhe3224/awesome-systematic-trading
 wilsonfreitas/awesome-quant
 ZhuLinsen/daily_stock_analysis
+Pairlens/trading-terminal
+lucidcog/openbacktesting
+amosWeiskopf/chiefindex-ceo-benchmarks
