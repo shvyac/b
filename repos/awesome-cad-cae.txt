@@ -150,3 +150,12 @@ yalmip/YALMIP
 outprinted/outprinted
 abdumutalipabay0/itwalks
 cmccomb/caexfer
+CauldronDevelopmentLLC/CAMotics
+dxf2gcode/dxf2gcode
+deepnest-next/deepnest
+LaserWeb/LaserWeb4
+bdring/FluidNC
+grblHAL/core
+cncjs/cncjs
+vlachoudis/bCNC
+Denvi/Candle
