@@ -1,18 +1,22 @@
 # owner/repo per line for shvyac/awesome-meshless-cae. Case must match README URLs.
 alan-turing-institute/PeriPy
 anlijun/awesome-CAE-software
+Anura3D/Anura3D_OpenSource
 Autodesk/XLB
 cb-geo/mpm
 dalcinl/igakit
 DualSPHysics/DualSPHysics
+fabricix/MPM-Geomechanics
 gismo/gismo
 InteractiveComputerGraphics/SPlisHSPlasH
 kaipartmann/Peridynamics.jl
 kimimgo/awesome-ai-cae
+larsblatny/matter
 lettucecfd/lettuce
 lululxvi/deepxde
 neuraloperator/neuraloperator
 NVIDIA/physicsnemo
+ORNL/CabanaPD
 peridigm/peridigm
 PeriHub/PeriLab.jl
 ProjectPhysX/FluidX3D
@@ -20,10 +24,14 @@ pypr/pysph
 qd-cae/awesome-CAE
 rafavzqz/geopdes
 sailfish-team/sailfish
+shvyac/awesome-cad-cam-cae
 shvyac/awesome-meshless-cae
 taichi-dev/taichi
 tkoyama010/awesome-lattice-boltzmann-method
 tkoyama010/awesome-open-source-cae
+trixi-framework/TrixiParticles.jl
+tum-pbs/diffSPH
 Xiangyu-Hu/SPHinXsys
 xzhang66/MPM3D-F90
+Yihao-Shi/GeoTaichi
 yuanming-hu/taichi_mpm
