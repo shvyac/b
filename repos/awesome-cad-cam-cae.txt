@@ -159,3 +159,8 @@ grblHAL/core
 cncjs/cncjs
 vlachoudis/bCNC
 Denvi/Candle
+jangtrinh/design-os-3d-blender
+Kai-Jungsthoefel/SOMA
+afterlight-engineering/open-maker
+spkane/freecad-addon-robust-mcp-server
+nilres/OpenECraft
