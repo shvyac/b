@@ -52,6 +52,7 @@ TryGhost/Ghost
 typecho/typecho
 umbraco/Umbraco-CMS
 umbraco/Umbraco-CMS-MCP-Dev
+vriteio/andesine
 wagtail/wagtail
 webflow/mcp-server
 webiny/webiny-js
