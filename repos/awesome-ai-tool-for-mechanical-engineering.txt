@@ -1,16 +1,20 @@
 # owner/repo per line for shvyac/awesome-ai-tool-for-mechanical-engineering. Case must match README URLs.
 010zx00x1/Awesome-Physical-Engineering-AI
+armpro24-blip/cad-cae-copilot
 brandonhimpfen/awesome-mechanical-engineering
 carla-simulator/carla
 earthtojake/text-to-cad
 eclipse-capella/capella
+emirmrkaljevic/mesh2cad
 esmini/esmini
 faust-machines/fusion360-mcp-server
 flatlogic/cadground
 haoming-luo/agentfem
 hedless/onshape-mcp
+kaizensx/form-studio
 kimimgo/awesome-ai-cae
 lululxvi/deepxde
+mlightcad/awesome-cad-agent
 neka-nat/freecad-mcp
 NVIDIA/physicsnemo
 pzfreo/build123d-mcp
