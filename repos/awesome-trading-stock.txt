@@ -73,3 +73,4 @@ ZhuLinsen/daily_stock_analysis
 Pairlens/trading-terminal
 lucidcog/openbacktesting
 amosWeiskopf/chiefindex-ceo-benchmarks
+tradermonty/claude-trading-skills
